@@ -9,7 +9,7 @@ The domain concerns **trip planning and management** for individuals and groups.
 
 Entities and relationships are summarized below and visualized in the domain diagram. Each entity encapsulates data and behavior relevant to the domain:
 
-*   #### **USer:** registered person with personal details and preferences; can own trips and participate in others’ trips.
+*   #### **User:** registered person with personal details and preferences; can own trips and participate in others’ trips.
 
 *   **Trip:** the overarching container for an itinerary; owned by a user; has a name, start/end dates, budget and list of destinations. A trip may have participants.
 
